@@ -1,0 +1,20 @@
+# Device-specific backups (unique per device, do not publish)
+tools/spreadtrum_flash_linux/splloader.bin
+tools/spreadtrum_flash_linux/uboot.bin
+tools/spreadtrum_flash_linux/spl-unlock.bin
+tools/spreadtrum_flash_linux/backup_spl/
+
+# Generated output from spd_dump
+tools/spreadtrum_flash_linux/pgpt.bin
+tools/spreadtrum_flash_linux/m.bin
+tools/spreadtrum_flash_linux/partition_*.xml
+
+# Logs
+tools/spreadtrum_flash_linux/Log/
+
+# Large binary archives (already extracted)
+tools/spreadtrum_flash_linux_V17.7.zip
+
+# Recovery images (too large for git, download from README links)
+recovery/*.img
+.marscode/
